@@ -50,10 +50,7 @@ class MovieReviewViewModel(
                             movieReviews = userReviews.results,
                             error = null
                         )
-                    }.let {
-                        println("ui review up ${state.value}")
                     }
-                    println("MOvie review suc ${_state.value.movieReviews}")
 
                 }
                 .onError {
